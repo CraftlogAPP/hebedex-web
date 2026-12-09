@@ -61,6 +61,10 @@ Für Bau, Metallbau, Montage, Lager, Logistik und Prüfdienste.
 - [Google Play](https://play.google.com/store/apps/details?id=com.hebedex.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
+## Gratis-Werkzeuge
+
+- [Anschlagmittel-Prüfprotokoll online ausfüllen](https://hebedex.dexware.app/anschlagmittel-pruefprotokoll-online.html): Prüfprotokoll für Ketten, Hebebänder, Rundschlingen und Zurrgurte kostenlos online ausfüllen: Prüfpunkte je Teil, Ampel, als PDF. Ohne Konto.
+
 ## Ratgeber
 
 - [Anschlagmittel prüfen: Fristen & Ablegereife](https://hebedex.dexware.app/ratgeber-anschlagmittel-pruefen.html): Ketten, Hebebänder, Rundschlingen und Drahtseile prüfen: jährlich nach DGUV Regel 109-017, Rissprüfung alle 3 Jahre, AM-VO in Österreich, Ablegereife.

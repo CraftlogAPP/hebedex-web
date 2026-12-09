@@ -7,7 +7,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 ## Was HebeDex macht
 
 - Jedes Teil hat seine Nummer: QR-Etikettenbogen ausdrucken (24 je Seite), an Kabelbinder oder Anhänger, scannen öffnet direkt die Prüfung. 10 gleiche Hebebänder in einem Schritt anlegen, Farbe nach Tragfähigkeit (EN 1492) vorgeschlagen.
-- Prüfen in 10 Sekunden: Scannen, „Alles in Ordnung" tippen, fertig. Nur bei einem Mangel klappt die Checkliste auf. Der Ablegereife-Rechner prüft Kette (Glieddicke, Längung), Drahtseil (Drahtbrüche auf 3d, 6d, 30d) und Haken (Maulaufweitung). Ab der Grenze zeigt der Rechner Rot, markiert den Prüfpunkt als Mangel und schlägt die Sperrung vor.
+- In 10 Sekunden dokumentiert: Scannen, „Alles in Ordnung" tippen, fertig. Nur bei einem Mangel klappt die Checkliste auf. Der Ablegereife-Rechner prüft Kette (Glieddicke, Längung), Drahtseil (Drahtbrüche auf 3d, 6d, 30d) und Haken (Maulaufweitung). Ab der Grenze zeigt der Rechner Rot, markiert den Prüfpunkt als Mangel und schlägt die Sperrung vor.
 - Prüfbuch als PDF, Fristen im Blick: Bestand mit Status, Prüfungen, Messwerte, Mängel, Fotos und Unterschrift, mit Rechtsgrundlagen für Deutschland und Österreich. Ampel auf der Startseite und Erinnerung 30 Tage vorher, auch an die Rissprüfung der Ketten.
 
 ## Am PC im Dexware-Dashboard
@@ -37,6 +37,7 @@ Für Bau, Metallbau, Montage, Lager, Logistik und Prüfdienste.
 
 ## Was HebeDex nicht ist
 
+- Keine Behörden-App: HebeDex ist ein privates Produkt von Dexware und steht in keiner Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden.
 - Kein Ersatz für die befähigte Person: HebeDex unterstützt ausschließlich bei der Dokumentation und ersetzt keine fachliche Beurteilung. HebeDex ersetzt die Befähigung nicht, es dokumentiert Prüfung, Messwerte und Ergebnis.
 - Keine Rechtsberatung: Die Ratgeber von HebeDex geben einen Überblick und ersetzen weder die Originaltexte der Vorschriften noch die Angaben des Herstellers oder die Beurteilung durch die befähigte Person.
 - Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft HebeDex im Browser (Anschlag- und Lastaufnahmemittel prüfen — mit Checkliste, Fotos und Unterschrift). QR-Scan, Erinnerungen und einige Extras gibt es vorerst nur in der Android-App.

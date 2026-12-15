@@ -239,6 +239,23 @@
     .pt-cta { background: var(--pa-w); border: 2px solid var(--pa); border-radius: 18px; padding: 26px 24px; margin: 34px 0 10px; }
     .pt-cta h2 { font-size: 22px; font-weight: 850; margin: 0 0 8px; }
     .pt-cta p { font-size: 15.5px; line-height: 1.6; color: var(--pi); margin: 0 0 16px; }
+    /* Regelwerke und offizielle Quellen (15.12.2026) */
+    .pt-quellen { margin: 30px 0 10px; }
+    .pt-quellen h2 { font-size: 20px; font-weight: 850; margin: 0 0 8px; }
+    .pt-quellen p { font-size: 14.5px; line-height: 1.55; color: var(--pm); margin: 0 0 12px; }
+    .pt-quellen ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .pt-quellen li { display: flex; gap: 12px; align-items: flex-start; margin: 0; padding: 11px 14px; border-radius: 12px; background: var(--pk); border: 1px solid var(--pr); font-size: 15px; line-height: 1.45; }
+    .pt-quellen li > span:last-child { min-width: 0; }
+    .pt-quellen a { color: var(--pa-t); font-weight: 650; text-decoration: underline; overflow-wrap: anywhere; }
+    .pt-quellen small { display: block; font-size: 12.5px; color: var(--pm); margin-top: 2px; }
+    .pt-cc { flex: none; display: inline-grid; place-items: center; min-width: 34px; height: 22px; margin-top: 1px; padding: 0 6px; border-radius: 6px;
+      font-size: 11.5px; font-weight: 800; letter-spacing: .05em; background: var(--pa-w); color: var(--pa-t); border: 1px solid var(--pa); }
+    .pt-quellen p.pt-q-norm { font-size: 13px; margin: 10px 0 0; }
+    .pt a.pt-q { color: var(--pa-t); text-decoration: underline; text-underline-offset: 2px; }
+    .pt-sheet a, .pt-sheet a.pt-q { color: #111; text-decoration: underline; }
+    /* Grundvorlage einiger Seiten nimmt der letzten Tabellenzeile den Rand (tr:last-child td) – im Protokoll nicht */
+    .pt-sheet tr:last-child td { border-bottom: 1px solid #777; }
+    a.head-norm { text-decoration: none; } a.head-norm:hover { text-decoration: underline; }
     .pt-hinweis { font-size: 13px; line-height: 1.55; color: var(--pm); margin: 26px 0 10px; padding-top: 16px; border-top: 1px solid var(--pr); }
     @media (max-width: 640px) {
       .pt-grid, .pt-grid.drei { grid-template-columns: 1fr; }
@@ -266,7 +283,7 @@
       .pt-sheet, .pt-sheet * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Anschlagmittel-Prüfprotokoll online (HebeDex)","url":"https://hebedex.dexware.app/anschlagmittel-pruefprotokoll-online.html","description":"Prüfprotokoll für Ketten, Hebebänder, Rundschlingen und Zurrgurte kostenlos online ausfüllen: Prüfpunkte je Teil, Ampel, als PDF. Ohne Konto.","applicationCategory":"BusinessApplication","operatingSystem":"Browser","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"datePublished":"2026-12-09","dateModified":"2026-12-09"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Anschlagmittel-Prüfprotokoll online (HebeDex)","url":"https://hebedex.dexware.app/anschlagmittel-pruefprotokoll-online.html","description":"Prüfprotokoll für Ketten, Hebebänder, Rundschlingen und Zurrgurte kostenlos online ausfüllen: Prüfpunkte je Teil, Ampel, als PDF. Ohne Konto.","applicationCategory":"BusinessApplication","operatingSystem":"Browser","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"datePublished":"2026-12-09","dateModified":"2026-12-15"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"HebeDex","item":"https://hebedex.dexware.app/"},{"@type":"ListItem","position":2,"name":"Ratgeber","item":"https://hebedex.dexware.app/ratgeber-anschlagmittel-pruefen.html"},{"@type":"ListItem","position":3,"name":"Prüfprotokoll online","item":"https://hebedex.dexware.app/anschlagmittel-pruefprotokoll-online.html"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist das Prüfprotokoll für Anschlagmittel wirklich kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du brauchst kein Konto und keine Anmeldung, und es gibt keine Werbung. Du trägst deine Teile ein und speicherst das Protokoll als PDF oder druckst es aus."}},{"@type":"Question","name":"Was gehört ins Prüfbuch für Anschlagmittel?","acceptedAnswer":{"@type":"Answer","text":"Nummer, Typ, Tragfähigkeit, Hersteller, Prüfdatum, Ergebnis, Messwerte, Mängel und der Name der prüfenden Person, bei Ketten zusätzlich das Datum der letzten Rissprüfung. Das Ergebnis ist aufzuzeichnen und mindestens bis zur nächsten Prüfung aufzubewahren. Mehr im Ratgeber Anschlagmittel prüfen."}},{"@type":"Question","name":"Wie oft müssen Ketten, Hebebänder und Zurrgurte geprüft werden?","acceptedAnswer":{"@type":"Answer","text":"Vor jedem Einsatz schaut die anschlagende Person das Teil an. In Deutschland: Frist laut Gefährdungsbeurteilung; die DGUV Regel 109-017 nennt für die Prüfung durch eine befähigte Person längstens 12 Monate, für Rundstahlketten zusätzlich mindestens alle 3 Jahre eine Rissprüfung. In Österreich gilt mindestens einmal im Kalenderjahr, höchstens 15 Monate Abstand (AM-VO § 8); kraftbetriebene Hebezeuge (z. B. Elektrokettenzug): Prüfen eigene Mitarbeiter, mindestens jedes vierte Jahr zusätzlich eine externe Prüfstelle (§ 8 Abs. 4 AM-VO). Zurrgurte werden in der Praxis ebenfalls jährlich geprüft."}},{"@type":"Question","name":"Ersetzt das Werkzeug die Prüfung durch die befähigte Person?","acceptedAnswer":{"@type":"Answer","text":"Nein. Prüfen darf eine befähigte Person, oft ein eigener Mitarbeiter mit Lehrgang für Anschlag- und Zurrmittel, oder ein externer Prüfdienst. Das Werkzeug hält nur fest, was festgestellt wurde."}},{"@type":"Question","name":"Wo werden meine Einträge gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Nur im Browser auf deinem Gerät, damit sie beim nächsten Besuch noch da sind. An uns oder an andere wird nichts übertragen. Auf einem anderen Gerät oder nach dem Löschen der Browserdaten sind die Einträge nicht mehr da. Speichere das Protokoll deshalb regelmäßig als PDF."}},{"@type":"Question","name":"Kann ich das Protokoll am Handy ausfüllen?","acceptedAnswer":{"@type":"Answer","text":"Ja, die Seite funktioniert am Handy, Tablet und PC. Für das PDF tippst du auf „Als PDF speichern“ und wählst im Druckfenster „Als PDF speichern“. Am iPhone geht das über das Druckfenster und dann „Teilen“."}},{"@type":"Question","name":"Was kann die HebeDex-App mehr?","acceptedAnswer":{"@type":"Answer","text":"HebeDex gibt jedem Teil eine Nummer mit QR-Etikett, rechnet die Ablegereife für Kette, Drahtseil und Haken und erstellt das Prüfbuch als PDF. Mit Pro erinnert die App an Fristen. Drei Teile bleiben dauerhaft kostenlos, das PDF hat dann ein Wasserzeichen."}}]}</script>
 </head>
@@ -276,7 +293,7 @@
       <header>
         <a href="index.html" class="logo"><img src="assets/apps/hebedex.webp" alt="HebeDex" width="40" height="40" /></a>
         <a href="index.html" class="brand">Hebe<b>Dex</b></a>
-        <span class="head-norm">DGUV R 109-017 · BetrSichV · AM-VO § 8</span>
+        <a class="head-norm" href="#quellen" title="Regelwerke und offizielle Quellen">DGUV R 109-017 · BetrSichV · AM-VO § 8</a>
       </header>
     </div>
   </div>
@@ -595,10 +612,10 @@
         <div class="pt-bar">
           <button class="pt-btn" type="button" id="a-pdf">Als PDF speichern / drucken</button>
           <button class="pt-btn leise" type="button" id="a-csv">Als Tabelle (CSV, Excel)</button>
-          <button class="pt-btn warn" type="button" id="a-leeren">Alle Einträge löschen</button>
+          <button class="pt-btn warn" type="button" id="a-leeren">Alles löschen</button>
         </div>
         <p class="pt-meld" id="a-meld" role="status" aria-live="polite"></p>
-        <p class="pt-speicher" id="a-speicher">Deine Einträge speichert nur dein Browser auf diesem Gerät. Es wird nichts an uns übertragen.</p>
+        <p class="pt-speicher" id="a-speicher">Deine Einträge speichert nur dein Browser auf diesem Gerät. Es wird nichts an uns übertragen. „Alles löschen“ entfernt Einträge, Kopfdaten und Namen wieder von diesem Gerät.</p>
       </div>
 
       <div class="pt-sheet" id="protokoll">
@@ -617,12 +634,12 @@
             <tr><td class="leer" colspan="8">Noch kein Teil eingetragen. Prüf oben das erste.</td></tr>
           </tbody>
         </table>
-        <p class="umfang"><b>Prüfumfang je Eintrag:</b> Prüfpunkte je Art des Teils wie in der HebeDex-App, angelehnt an die Ablegekriterien der DGUV Information 209-013, die DGUV Regel 109-017 und die Herstellerangaben. i.&nbsp;O. = in Ordnung.</p>
+        <p class="umfang"><b>Prüfumfang je Eintrag:</b> Prüfpunkte je Art des Teils wie in der HebeDex-App, angelehnt an die Ablegekriterien der <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-informationen/321/anschlaeger" target="_blank" rel="noopener">DGUV Information 209-013</a>, die <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/3920/betreiben-von-lastaufnahmemitteln-und-anschlagmitteln-im-hebezeugbetrieb" target="_blank" rel="noopener">DGUV Regel 109-017</a> und die Herstellerangaben. i.&nbsp;O. = in Ordnung.</p>
         <div class="unter">
           <div>Datum, Unterschrift der befähigten Person</div>
           <div>Gesehen: Datum, Unterschrift Arbeitgeber / Verantwortliche/r</div>
         </div>
-        <p class="fuss">Erstellt mit dem kostenlosen Prüfprotokoll von HebeDex (hebedex.dexware.app). Alle Angaben wurden von Hand eingetragen. Ersetzt nicht die Prüfung durch eine zur Prüfung befähigte Person. Vorlage zur Dokumentation – keine Behörden-App, keine Rechtsberatung; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben.</p>
+        <p class="fuss">Erstellt mit <a href="https://play.google.com/store/apps/details?id=com.hebedex.app&amp;referrer=utm_source%3Dhebedex-pdf%26utm_medium%3Dpdf%26utm_campaign%3Danschlagmittel-pruefprotokoll-online">HebeDex – Anschlagmittel-Prüfung per App dokumentieren</a> (<a href="https://hebedex.dexware.app/">hebedex.dexware.app</a>). Alle Angaben wurden von Hand eingetragen. Ersetzt nicht die Prüfung durch eine zur Prüfung befähigte Person. Privates Angebot von Dexware – keine Behörden-Vorlage, keine Rechtsberatung; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben.</p>
       </div>
 
       <div class="pt-box">
@@ -636,7 +653,7 @@
           <li>Jedes Teil eindeutig nummerieren, z. B. K-001 für Ketten oder HB-014 für Hebebänder. Bei Hebebändern verschleißen Etiketten oft; wetterfeste Anhänger halten länger.</li>
           <li>Messwerte wie Glieddicke, Längung, Maulweite oder Drahtbrüche unter „Mängel / Bemerkung“ mit eintragen.</li>
           <li>Fehlendes oder unlesbares Etikett: Teil nicht mehr verwenden.</li>
-          <li>Bei Rundstahlketten das Datum der letzten Rissprüfung festhalten; sie ist mindestens alle 3 Jahre fällig.</li>
+          <li>Bei Rundstahlketten das Datum der letzten Rissprüfung festhalten; sie ist nach <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/3920/betreiben-von-lastaufnahmemitteln-und-anschlagmitteln-im-hebezeugbetrieb" target="_blank" rel="noopener">DGUV Regel 109-017</a> mindestens alle 3 Jahre fällig.</li>
           <li>Ausgesonderte Teile mit Grund im Protokoll lassen. Fristen und Ablegegrenzen stehen im <a href="ratgeber-anschlagmittel-pruefen.html">Ratgeber Anschlagmittel prüfen</a>, Zurrgurte im <a href="ratgeber-zurrgurte-ablegereife.html">Ratgeber Zurrgurte prüfen</a>.</li>
         </ul>
       </div>
@@ -653,7 +670,7 @@
         </details>
         <details>
           <summary>Wie oft müssen Ketten, Hebebänder und Zurrgurte geprüft werden?</summary>
-          <p>Vor jedem Einsatz schaut die anschlagende Person das Teil an. In Deutschland: Frist laut Gefährdungsbeurteilung; die DGUV Regel 109-017 nennt für die Prüfung durch eine befähigte Person längstens 12 Monate, für Rundstahlketten zusätzlich mindestens alle 3 Jahre eine Rissprüfung. In Österreich gilt mindestens einmal im Kalenderjahr, höchstens 15 Monate Abstand (AM-VO §&nbsp;8); kraftbetriebene Hebezeuge (z. B. Elektrokettenzug): Prüfen eigene Mitarbeiter, mindestens jedes vierte Jahr zusätzlich eine externe Prüfstelle (§&nbsp;8 Abs.&nbsp;4 AM-VO). Zurrgurte werden in der Praxis ebenfalls jährlich geprüft.</p>
+          <p>Vor jedem Einsatz schaut die anschlagende Person das Teil an. In Deutschland: Frist laut Gefährdungsbeurteilung; die <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/3920/betreiben-von-lastaufnahmemitteln-und-anschlagmitteln-im-hebezeugbetrieb" target="_blank" rel="noopener">DGUV Regel 109-017</a> nennt für die Prüfung durch eine befähigte Person längstens 12 Monate, für Rundstahlketten zusätzlich mindestens alle 3 Jahre eine Rissprüfung. In Österreich gilt mindestens einmal im Kalenderjahr, höchstens 15 Monate Abstand (<a class="pt-q" href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20000727&amp;Paragraf=8" target="_blank" rel="noopener">AM-VO §&nbsp;8</a>); kraftbetriebene Hebezeuge (z. B. Elektrokettenzug): Prüfen eigene Mitarbeiter, mindestens jedes vierte Jahr zusätzlich eine externe Prüfstelle (<a class="pt-q" href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20000727&amp;Paragraf=8" target="_blank" rel="noopener">§&nbsp;8 Abs.&nbsp;4 AM-VO</a>). Zurrgurte werden in der Praxis ebenfalls jährlich geprüft.</p>
         </details>
         <details>
           <summary>Ersetzt das Werkzeug die Prüfung durch die befähigte Person?</summary>
@@ -679,7 +696,18 @@
         <a class="pt-btn" href="https://play.google.com/store/apps/details?id=com.hebedex.app&amp;referrer=utm_source%3Dhebedex-ratgeber%26utm_medium%3Dweb%26utm_campaign%3Danschlagmittel-pruefprotokoll-online">HebeDex im Play Store →</a>
       </div>
 
-      <p class="pt-hinweis"><strong>Vorlage zur Dokumentation – keine Behörden-App, keine Rechtsberatung; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben.</strong><br />Hinweis: Dieses Werkzeug und die Informationen sind allgemein gehalten. Sie ersetzen weder die Prüfung durch eine befähigte Person noch eine Rechtsberatung. Maßgeblich sind die DGUV Regel 109-017, die Angaben des Herstellers und die Gefährdungsbeurteilung.</p>
+      <section class="pt-quellen" id="quellen" aria-labelledby="h-quellen">
+        <h2 id="h-quellen">Regelwerke und offizielle Quellen</h2>
+        <p>Die genannten Vorschriften im Original, bei der amtlichen oder herausgebenden Stelle. Diese Seite ist ein privates Angebot von Dexware – keine Behörden-Seite, keine Rechtsberatung.</p>
+        <ul>
+          <li><span class="pt-cc" title="Deutschland">DE</span><span><a href="https://publikationen.dguv.de/regelwerk/dguv-regeln/3920/betreiben-von-lastaufnahmemitteln-und-anschlagmitteln-im-hebezeugbetrieb" target="_blank" rel="noopener">DGUV Regel 109-017 „Betreiben von Lastaufnahmemitteln und Anschlagmitteln im Hebezeugbetrieb“</a><small>publikationen.dguv.de</small></span></li>
+          <li><span class="pt-cc" title="Deutschland">DE</span><span><a href="https://publikationen.dguv.de/regelwerk/dguv-informationen/321/anschlaeger" target="_blank" rel="noopener">DGUV Information 209-013 „Anschläger“</a><small>publikationen.dguv.de</small></span></li>
+          <li><span class="pt-cc" title="Deutschland">DE</span><span><a href="https://www.gesetze-im-internet.de/betrsichv_2015/__14.html" target="_blank" rel="noopener">Betriebssicherheitsverordnung § 14 (Prüfung von Arbeitsmitteln)</a><small>gesetze-im-internet.de</small></span></li>
+          <li><span class="pt-cc" title="Österreich">AT</span><span><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=20000727&amp;Paragraf=8" target="_blank" rel="noopener">Arbeitsmittelverordnung § 8 (wiederkehrende Prüfungen)</a><small>Rechtsinformationssystem des Bundes (ris.bka.gv.at)</small></span></li>
+        </ul>
+      </section>
+
+      <p class="pt-hinweis"><strong>Privates Angebot von Dexware – keine Behörden-Seite, keine Rechtsberatung.</strong> Keine Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden. Das Werkzeug ist eine Vorlage zur Dokumentation; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben.<br />Hinweis: Dieses Werkzeug und die Informationen sind allgemein gehalten. Sie ersetzen weder die Prüfung durch eine befähigte Person noch eine Rechtsberatung. Maßgeblich sind die <a class="pt-q" href="https://publikationen.dguv.de/regelwerk/dguv-regeln/3920/betreiben-von-lastaufnahmemitteln-und-anschlagmitteln-im-hebezeugbetrieb" target="_blank" rel="noopener">DGUV Regel 109-017</a>, die Angaben des Herstellers und die Gefährdungsbeurteilung.</p>
     </main>
 
   <div class="foot">
@@ -859,7 +887,7 @@
         var id = b.getAttribute('data-weg'), i = -1;
         stand.eintraege.forEach(function (e, j) { if (e.id === id) i = j; });
         if (i < 0) return;
-        zuletzt = stand.eintraege.splice(i, 1);
+        zuletzt = stand.eintraege.splice(i, 1); zuletztAlles = null;
         sichern(); zeichnen();
         aMeld.className = 'pt-meld';
         aMeld.innerHTML = 'Eintrag gelöscht. <button type="button" id="a-undo">Rückgängig</button>';
@@ -867,29 +895,42 @@
         zuletztTimer = setTimeout(function () { zuletzt = null; aMeld.textContent = ''; }, 8000);
       });
       aMeld.addEventListener('click', function (ev) {
-        if (!ev.target || ev.target.id !== 'a-undo' || !zuletzt) return;
-        stand.eintraege = stand.eintraege.concat(zuletzt); zuletzt = null;
+        if (!ev.target || ev.target.id !== 'a-undo') return;
+        if (zuletztAlles) { stand = zuletztAlles; zuletztAlles = null; zuletzt = null; formularAusStand(); }
+        else if (zuletzt) { stand.eintraege = stand.eintraege.concat(zuletzt); zuletzt = null; }
+        else return;
         sichern(); zeichnen(); melden(aMeld, 'Wiederhergestellt.', 'ok');
       });
 
-      // Alle löschen: zweimal tippen (kein Browser-Dialog)
-      var leeren = $('a-leeren'), scharfTimer = null;
+      // Alles löschen: zweimal tippen (kein Browser-Dialog). Entfernt Einträge, Kopfdaten und gemerkten Namen/Art
+      // vom Gerät (localStorage-Schlüssel weg); „Rückgängig“ stellt alles wieder her (15.12.2026).
+      var leeren = $('a-leeren'), scharfTimer = null, zuletztAlles = null;
+      function formularAusStand() {
+        Array.prototype.forEach.call(document.querySelectorAll('#t-kopf [data-k]'), function (el) { el.value = txt(stand.kopf[el.getAttribute('data-k')]); });
+        $('e-name').value = txt(stand.name); $('e-art').value = txt(stand.art);
+      }
+      function etwasGespeichert() {
+        return stand.eintraege.length > 0 || !!stand.name || !!stand.art || Object.keys(stand.kopf).some(function (k) { return txt(stand.kopf[k]).trim() !== ''; });
+      }
+      function leerenZurueck() { leeren.classList.remove('scharf'); leeren.textContent = 'Alles löschen'; }
       leeren.addEventListener('click', function () {
-        if (!stand.eintraege.length) { melden(aMeld, 'Es gibt noch keine Einträge.', ''); return; }
+        if (!etwasGespeichert()) { melden(aMeld, 'Auf diesem Gerät ist nichts gespeichert.', ''); return; }
         if (!leeren.classList.contains('scharf')) {
-          leeren.classList.add('scharf'); leeren.textContent = 'Wirklich alle ' + stand.eintraege.length + ' löschen?';
+          var n = stand.eintraege.length;
+          leeren.classList.add('scharf'); leeren.textContent = n ? 'Wirklich alles löschen (' + n + (n === 1 ? ' Eintrag' : ' Einträge') + ')?' : 'Wirklich alles löschen?';
           clearTimeout(scharfTimer);
-          scharfTimer = setTimeout(function () { leeren.classList.remove('scharf'); leeren.textContent = 'Alle Einträge löschen'; }, 5000);
+          scharfTimer = setTimeout(leerenZurueck, 5000);
           return;
         }
         clearTimeout(scharfTimer);
-        zuletzt = stand.eintraege; stand.eintraege = [];
-        leeren.classList.remove('scharf'); leeren.textContent = 'Alle Einträge löschen';
-        sichern(); zeichnen();
+        zuletztAlles = stand; zuletzt = null;
+        stand = { kopf: {}, eintraege: [], name: '', art: '' };
+        try { window.localStorage.removeItem(C.key); } catch (e) { /* Speicher gesperrt: es liegt nichts */ }
+        leerenZurueck(); formularAusStand(); zeichnen();
         aMeld.className = 'pt-meld';
-        aMeld.innerHTML = 'Alle Einträge gelöscht. <button type="button" id="a-undo">Rückgängig</button>';
+        aMeld.innerHTML = 'Alles auf diesem Gerät gelöscht. <button type="button" id="a-undo">Rückgängig</button>';
         clearTimeout(zuletztTimer);
-        zuletztTimer = setTimeout(function () { zuletzt = null; aMeld.textContent = ''; }, 10000);
+        zuletztTimer = setTimeout(function () { zuletztAlles = null; aMeld.textContent = ''; }, 10000);
       });
 
       // PDF / Drucken: Dateiname über den Seitentitel

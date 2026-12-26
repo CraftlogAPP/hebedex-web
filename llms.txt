@@ -50,6 +50,7 @@ Für Bau, Metallbau, Montage, Lager, Logistik und Prüfdienste.
 - Wann ist eine Kette ablegereif? Unter anderem bei 5 % Längung der Kette oder eines Glieds, wenn die mittlere Glieddicke an der Auflagestelle 10 % unter dem Nennmaß liegt, und bei Rissen, Kerben, Verformung oder Hitzeschäden; dazu kommen die Angaben des Herstellers.
 - Läuft HebeDex auch im Büro? Ja. Bestand, fällige Prüfungen und gesperrte Teile stehen im Dexware-Dashboard auch im Browser.
 - Lässt sich HebeDex vorher ausprobieren? Gern. Direkt nach der Willkommens-Tour füllt ein Tipp ein Beispiel-Lager mit 8 Musterteilen. Sie belasten dein Gratis-Kontingent von 3 Teilen nicht und verschwinden mit einem weiteren Tipp.
+- In welchen Sprachen gibt es HebeDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Jeder im Team stellt sie an seinem Handy unter „Mehr“ → „Sprache“ ein. Der Prüfbericht bleibt bei einem Betrieb in Deutschland auf Deutsch, auch wenn ein Prüfer die App auf Polnisch benutzt. Was du selbst einträgst, übersetzt die App nicht.
 - Alle Antworten: https://hebedex.dexware.app/#faq
 
 ## Seiten
